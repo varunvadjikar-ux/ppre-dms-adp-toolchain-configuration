@@ -5,11 +5,11 @@ folder('PPRE-Automation') {
     description('PPRE Automation Jobs to deploy, maintain and initialize PPRE Jobs')
 }
 
-listView("PPRE Automation") {
+listView('PPRE Automation') {
     description('PPRE Automation Jobs to deploy, maintain and initialize PPRE')
     recurse()
     jobs {
         name('ppre-restart')
-       
-     }
+        name('ppre-cleanup-dossier')
+    }
 }
