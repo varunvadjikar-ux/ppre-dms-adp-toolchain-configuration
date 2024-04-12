@@ -19,3 +19,4 @@
 #   https://github.developer.allianz.io/CRP/docker-jenkins/blob/master/master/contrib/configuration/aks/aks-plugins.txt
 #
 ansicolor:0.6.2
+uno-choice:2.7
