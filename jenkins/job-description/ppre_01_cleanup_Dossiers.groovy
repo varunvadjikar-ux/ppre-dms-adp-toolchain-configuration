@@ -10,12 +10,12 @@ pipelineJob('ppre-cleanup-dossier') {
         stringParam('Username', '', 'provide release name e.g. 1.0.0-beta1')
         stringParam('Password', '', 'provide release name e.g. 1.0.0-beta1')
         //Application Helm Settings
-        activeChoiceParam('DEPLOYMENT_TYPE')
+        activeChoiceParam('LOB')
         {
-            description('select BMP or NON-BMP')
+            description('Line Of Business')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['NON-BMP','BMP']""")
+                script("""return ['Property JV','Indirect']""")
             }
         }
 
