@@ -12,4 +12,13 @@ listView('PPRE Automation') {
         name('ppre-restart')
         name('ppre-cleanup-dossier')
     }
+    columns {
+        status()
+        weather()
+        name()
+        lastSuccess()
+        lastFailure()
+        lastDuration()
+        buildButton()
+    }
 }
