@@ -28,18 +28,18 @@ pipelineJob('ppre-cleanup-dossier') {
         }
     }
 
-    definition {
-        cpsScm {
-            scm {
-                git {
-                    remote {
-                        github('realestate/DOCSatARE', 'https', 'github.developer.allianz.io')
-                        credentials('git-token-credentials')
-                    }
-                    branch('master')
-                }
-            }
-            scriptPath('adsr-bpl/Jenkinsfile-build')
-        }
-    }
+    // definition {
+    //     cpsScm {
+    //         scm {
+    //             git {
+    //                 remote {
+    //                     github('realestate/DOCSatARE', 'https', 'github.developer.allianz.io')
+    //                     credentials('git-token-credentials')
+    //                 }
+    //                 branch('master')
+    //             }
+    //         }
+    //         scriptPath('adsr-bpl/Jenkinsfile-build')
+    //     }
+    // }
 }
