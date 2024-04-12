@@ -7,8 +7,8 @@ pipelineJob('ppre-cleanup-dossier') {
     displayName('PPRE DOSSIER CLEANUP - TOOL')
     parameters {
         stringParam('GIT_BRANCH', 'master', 'Branch Name')
-        stringParam('Username', '', 'provide release name e.g. 1.0.0-beta1')
-        stringParam('Password', '', 'provide release name e.g. 1.0.0-beta1')
+        stringParam('Username', '', 'provide user to access DMS')
+        stringParam('Password', '', 'provide password to access DMS')
         //Application Helm Settings
         activeChoiceParam('LOB')
         {
