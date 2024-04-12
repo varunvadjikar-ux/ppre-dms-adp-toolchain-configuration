@@ -15,10 +15,17 @@ pipelineJob('ppre-cleanup-dossier') {
             description('Line Of Business')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['Property JV','Indirect']""")
+                script("""return ['Propery JV','Debt','Indirect','Deal Direct Acquisition','Deal Direct Sales','Deal Indirect Acquisition','Deal Indirect Sales','Marcom','3P APAC']""")
             }
         }
-
+        activeChoiceParam('STAGE')
+        {
+            description('Environment')
+            choiceType('SINGLE_SELECT')
+            groovyScript {
+                script("""return ['DEV','SIT']""")
+            }
+        }
     }
 
     definition {
