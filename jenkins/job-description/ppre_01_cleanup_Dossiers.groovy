@@ -33,13 +33,13 @@ pipelineJob('ppre-cleanup-dossier') {
             scm {
                 git {
                     remote {
-                        github('realestate/DOCSatARE', 'https', 'github.developer.allianz.io')
+                        github('realestate/ppre-jenkins', 'https', 'github.developer.allianz.io')
                         credentials('git-token-credentials')
                     }
                     branch('master')
                 }
             }
-            scriptPath('adsr-bpl/Jenkinsfile-build')
+            scriptPath('ppre-opl/Jenkinsfile-clean-up-dossier')
         }
     }
 }
