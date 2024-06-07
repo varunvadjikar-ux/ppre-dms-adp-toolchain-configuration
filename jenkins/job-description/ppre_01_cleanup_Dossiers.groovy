@@ -40,7 +40,7 @@ pipelineJob('ppre-cleanup-dossier') {
                     branch('master')
                 }
             }
-            scriptPath('ppre-opl/Jenkinsfile-clean-up-dossier')
+            scriptPath('ppre-opl/ARECleanUpToolMaven/Jenkinsfile-clean-up-dossier')
         }
     }
 }
