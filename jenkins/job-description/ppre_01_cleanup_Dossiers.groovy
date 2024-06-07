@@ -9,6 +9,7 @@ pipelineJob('ppre-cleanup-dossier') {
         stringParam('GIT_BRANCH', 'master', 'Branch Name')
         stringParam('Username', '', 'provide user to access DMS')
         stringParam('Password', '', 'provide password to access DMS')
+        stringParam('ID', '', 'provide ID of the dossier')
         //Application Helm Settings
         activeChoiceParam('LOB')
         {
