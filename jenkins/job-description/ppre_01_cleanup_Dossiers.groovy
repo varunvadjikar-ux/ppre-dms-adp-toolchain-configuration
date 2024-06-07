@@ -16,7 +16,7 @@ pipelineJob('ppre-cleanup-dossier') {
             description('Line Of Business')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['Propery JV','Debt','Indirect','Deal Direct Acquisition','Deal Direct Sales','Deal Indirect Acquisition','Deal Indirect Sales','Marcom','3P APAC']""")
+                script("""return ['Property JV','Debt','Indirect','Deal Direct Acquisition','Deal Direct Sales','Deal Indirect Acquisition','Deal Indirect Sales','Marcom','3P APAC']""")
             }
         }
         activeChoiceParam('STAGE')
@@ -24,7 +24,7 @@ pipelineJob('ppre-cleanup-dossier') {
             description('Environment')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['DEV','SIT']""")
+                script("""return ['DEV','SIT','UAT']""")
             }
         }
     }
@@ -37,7 +37,7 @@ pipelineJob('ppre-cleanup-dossier') {
                         github('realestate/ppre-jenkins', 'https', 'github.developer.allianz.io')
                         credentials('git-token-credentials')
                     }
-                    branch('master')
+                    branch('main')
                 }
             }
             scriptPath('ppre-opl/ARECleanUpToolMaven/Jenkinsfile-clean-up-dossier')
