@@ -35,3 +35,9 @@ deployment-tools:
       cpu_request: 500m
       memory_request: 1Gi
       image: adp-jenkins-agent-deployment-tools
+maven-jdk8:
+  containers:
+    jnlp:
+      cpu_request: 500m
+      memory_request: 1Gi
+      image: adp-jenkins-agent-maven:jdk8
