@@ -8,9 +8,9 @@ pipelineJob('ppre-cleanup-dossier') {
     parameters {
        
         stringParam('Username', '', 'provide user to access DMS')
-        stringParam('Password', '', 'provide password to access DMS')
+        stringParam('Password1', '', 'provide password to access DMS')
         stringParam('ID', '', 'provide ID of the dossier')
-        //Application Helm Settings
+
         activeChoiceParam('LOB')
         {
             description('Line Of Business')
