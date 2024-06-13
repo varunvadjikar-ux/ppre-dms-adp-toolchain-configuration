@@ -6,7 +6,7 @@ def no_proxy = System.getenv('no_proxy')
 pipelineJob('ppre-cleanup-dossier') {
     displayName('PPRE DOSSIER CLEANUP - TOOL')
     parameters {
-        stringParam('GIT_BRANCH', 'master', 'Branch Name')
+       
         stringParam('Username', '', 'provide user to access DMS')
         stringParam('Password', '', 'provide password to access DMS')
         stringParam('ID', '', 'provide ID of the dossier')
