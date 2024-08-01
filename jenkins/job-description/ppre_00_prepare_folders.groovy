@@ -22,3 +22,20 @@ listView('PPRE Automation') {
         buildButton()
     }
 }
+listView("PPRE Testing") {
+    description('PPRE Testing Jobs')
+    recurse()
+    jobs {
+        name('ppre-test-selenium-automation')
+        regex("(ppre-test-.*)")
+    }
+    columns {
+        status()
+        weather()
+        name()
+        lastSuccess()
+        lastFailure()
+        lastDuration()
+        buildButton()
+    }
+}
