@@ -74,4 +74,11 @@ definition {
 			scriptPath("Jenkinsfile-ADSRTestAutomation")
 		}
 	}
+    disabled(false)
+    configure {
+    it / 'properties' / 'com.coravy.hudson.plugins.github.GithubProjectProperty' {
+        'projectUrl'('https://github.developer.allianz.io/realestate/PPRE_TestAutomation.git')
+        displayName()
+        }   
+    }
 }
