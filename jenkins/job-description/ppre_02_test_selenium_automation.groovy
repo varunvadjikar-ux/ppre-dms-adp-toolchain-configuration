@@ -8,21 +8,7 @@ pipelineJob ('ppre-test-selenium-automation') {
 
     parameters {
 
-        stringParam('GIT_BRANCH_JENKINSFILE', 'master', 'GitHub Branch name - for the Jenkins File - for Postman repository only')
-        gitParameter {
-            name('GIT_BRANCH')
-            description('GitHub Branch name - Automation scripts to be executed.')
-            defaultValue('master')
-            branchFilter('.*')
-            tagFilter('.*')
-            selectedValue('DEFAULT')
-            sortMode('ASCENDING_SMART')
-            type('PT_BRANCH')
-            branch('')
-            useRepository('https://github.developer.allianz.io/realestate/PPRE_TestAutomation.git')
-            quickFilterEnabled(false)
-            
-        }
+        stringParam('GIT_BRANCH', 'master', 'GitHub Branch name - for the Jenkins File - for Postman repository only')
         
            //parameter for cisl version
         activeChoiceParam('EXECUTION_ENVIRONMENT')
@@ -71,14 +57,7 @@ definition {
 					branch("PPRE_TestAutomation/\${GIT_BRANCH}")
 				}
 			}
-			scriptPath("Jenkinsfile-ADSRTestAutomation")
+			scriptPath("Jenkinsfile-PPRETestAutomation")
 		}
 	}
-    disabled(false)
-    configure {
-    it / 'properties' / 'com.coravy.hudson.plugins.github.GithubProjectProperty' {
-        'projectUrl'('https://github.developer.allianz.io/realestate/PPRE_TestAutomation.git')
-        displayName()
-        }   
-    }
 }
