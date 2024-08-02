@@ -41,3 +41,9 @@ maven-jdk8:
       cpu_request: 500m
       memory_request: 1Gi
       image: adp-jenkins-agent-maven:jdk8
+maven-jdk17-browsers:
+  containers:
+    jnlp:
+      cpu_request: 500m
+      memory_request: 1Gi
+      image: adp-jenkins-agent-maven-with-browsers:jdk17
