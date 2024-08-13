@@ -42,6 +42,8 @@ maven-jdk8:
       memory_request: 1Gi
       image: adp-jenkins-agent-maven:jdk8
 maven-jdk17-browsers:
+  env_vars:                                     # list of environment variables provided the containers
+    no_proxy: localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,44.0.0.0/8,.allianz,.aeat.allianz.at,.svc,.cluster.local,github.developer.allianz.io,cmp.allianz.net
   containers:
     jnlp:
       cpu_request: 500m
