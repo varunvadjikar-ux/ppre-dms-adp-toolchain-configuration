@@ -50,11 +50,11 @@ definition {
 			scm {
 				git {
 					remote {
-						name("PPRE_TestAutomation")
-						github('realestate/PPRE_TestAutomation', 'https', 'github.developer.allianz.io')
+						name("PPRE_SeleniumTestAutomation")
+						github('realestate/PPRE_SeleniumTestAutomation', 'https', 'github.developer.allianz.io')
                         credentials("git-token-credentials")
 					}
-					branch("PPRE_TestAutomation/\${GIT_BRANCH}")
+					branch("PPRE_SeleniumTestAutomation/\${GIT_BRANCH}")
 				}
 			}
 			scriptPath("Jenkinsfile-PPRETestAutomation")
