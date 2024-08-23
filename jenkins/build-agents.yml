@@ -49,15 +49,4 @@ maven-jdk17-browsers:
       cpu_request: 500m
       memory_request: 1Gi
       image: adp-jenkins-agent-maven-with-browsers:jdk17
-      args: ['cat']
-      volumeMounts:
-        - name: chrome-extension
-          mountPath: /chrome-extension
-        - name: shm
-          mountPath: /dev/shm
-  volumes:
-    - name: chrome-extension
-      hostPath:
-        path: /home/jenkins/workspace/ppre-test-selenium-automation/src/test/resources/drivers/jenkins/chrome-extension
-    - name: shm
-      emptyDir: {}
+      args: ['-v /home/jenkins/workspace/ppre-test-selenium-automation/src/test/resources/drivers/jenkins/chrome-extension:/chrome-extension -v /dev/shm:/dev/shmt']
