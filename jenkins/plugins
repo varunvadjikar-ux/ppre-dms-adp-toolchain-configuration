@@ -20,3 +20,5 @@
 #
 ansicolor:0.6.2
 uno-choice:2.7
+allure-jenkins-plugin:2.31.1
+testng-plugin:835.v51ed3da_fcc35
