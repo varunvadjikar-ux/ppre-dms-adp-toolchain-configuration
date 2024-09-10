@@ -1,0 +1,9 @@
+tool:
+  allure:
+    installations:
+    - name: "AllureReports"
+      properties:
+      - installSource:
+          installers:
+          - allureCommandlineInstaller:
+              id: "2.30.0"
