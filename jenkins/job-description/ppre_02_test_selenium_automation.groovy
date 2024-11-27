@@ -16,7 +16,7 @@ pipelineJob ('ppre-test-selenium-automation') {
             description('select application stage to be tested')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['SIT','TEST']""")
+                script("""return ['SIT']""")
             }
         }
 
@@ -26,12 +26,12 @@ pipelineJob ('ppre-test-selenium-automation') {
             description('select Test Suite Name')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['Regression','Smoke']""")
+                script("""return ['Regression']""")
             }
         }
         
         //test suite selection
-        activeChoiceParam('jiraTestCycleCreationFolderName')
+        /*activeChoiceParam('jiraTestCycleCreationFolderName')
         {
             description('select the JIRA Test Cycle Folder Name where to create the Test Cycle.')
             choiceType('SINGLE_SELECT')
@@ -41,7 +41,7 @@ pipelineJob ('ppre-test-selenium-automation') {
         }
 
         booleanParam("UPDATE_JIRA", true, "Check this box if JIRA Test cycle result needs to be updated")
-
+        */
         
     }
 
