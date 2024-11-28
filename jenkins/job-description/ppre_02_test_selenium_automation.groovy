@@ -29,6 +29,16 @@ pipelineJob ('ppre-test-selenium-automation') {
                 script("""return ['Regression']""")
             }
         }
+
+         //test suite selection
+        activeChoiceParam('BROWSER_TYPE')
+        {
+            description('select The browser for execution - Chrome / Edge')
+            choiceType('SINGLE_SELECT')
+            groovyScript {
+                script("""return ['Chrome','Edge']""")
+            }
+        }
         
         //test suite selection
         /*activeChoiceParam('jiraTestCycleCreationFolderName')
