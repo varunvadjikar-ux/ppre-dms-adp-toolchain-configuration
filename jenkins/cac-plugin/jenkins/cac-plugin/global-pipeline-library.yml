@@ -1,0 +1,15 @@
+unclassified:
+  globalLibraries:
+    libraries:
+    - defaultVersion: "main"
+      name: "ppre-keepass"
+      retriever:
+        modernSCM:
+          libraryPath: "Keepass/"
+          scm:
+            git:
+              credentialsId: "git-token-credentials"
+              id: "389d212d-a92c-4452-962f-0fe9ff0a43e0"
+              remote: "https://github.developer.allianz.io/realestate/ppre-jenkins.git"
+              traits:
+              - "gitBranchDiscovery"
