@@ -26,7 +26,7 @@ pipelineJob ('ppre-test-selenium-automation') {
             description('select Test Suite Name')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['PropertyJV_Regression_1','PropertyJV_Regression_2','PropertyJV_Regression_3','PropertyJV_Regression_4','PropertyJV_Regression_5','PropertyJV_Regression_6','PropertyJV_Regression_7','PropertyJV_Regression_8','Regression_Indirect','Regression_PropertyJV']""")
+                script("""return ['PropertyJV_Regression_1','PropertyJV_Regression_2','PropertyJV_Regression_3','PropertyJV_Regression_4','PropertyJV_Regression_5','PropertyJV_Regression_6','PropertyJV_Regression_7','PropertyJV_Regression_8','PropertyJV_Regression_9','Regression_Indirect','Regression_PropertyJV']""")
             }
         }
 
