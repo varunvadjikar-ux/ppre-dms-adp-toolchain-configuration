@@ -16,7 +16,7 @@ pipelineJob ('ppre-test-selenium-automation') {
             description('select application stage to be tested')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['SIT','UAT']""")
+                script("""return ['SIT','UAT','PROD']""")
             }
         }
 
