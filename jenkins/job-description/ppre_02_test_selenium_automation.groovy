@@ -26,7 +26,7 @@ pipelineJob ('ppre-test-selenium-automation') {
             description('select Test Suite Name')
             choiceType('SINGLE_SELECT')
             groovyScript {
-                script("""return ['Regression_PropertyJV_PROD','Regression_Indirect_PROD','Indirect_Regression_1','Indirect_Regression_2','Indirect_Regression_3','Indirect_Regression_4','Indirect_Regression_5','Indirect_Regression_6','Indirect_Regression_7','Indirect_Regression_8','PropertyJV_Regression_1','PropertyJV_Regression_2','PropertyJV_Regression_3','PropertyJV_Regression_4','PropertyJV_Regression_5','PropertyJV_Regression_6','PropertyJV_Regression_7','PropertyJV_Regression_8','PropertyJV_Regression_9','Regression_Indirect','Regression_PropertyJV']""")
+                script("""return ['Smoke_Indirect.xml','Smoke_PropertyJV.xml','PROD_TestExecution.xml','Regression_PropertyJV_PROD','Regression_Indirect_PROD','Indirect_Regression_1','Indirect_Regression_2','Indirect_Regression_3','Indirect_Regression_4','Indirect_Regression_5','Indirect_Regression_6','Indirect_Regression_7','Indirect_Regression_8','PropertyJV_Regression_1','PropertyJV_Regression_2','PropertyJV_Regression_3','PropertyJV_Regression_4','PropertyJV_Regression_5','PropertyJV_Regression_6','PropertyJV_Regression_7','PropertyJV_Regression_8','PropertyJV_Regression_9','Regression_Indirect','Regression_PropertyJV']""")
             }
         }
 
