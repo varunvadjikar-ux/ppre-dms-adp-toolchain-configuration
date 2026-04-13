@@ -46,6 +46,6 @@ maven-jdk17-browsers:
     no_proxy: localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,44.0.0.0/8,.allianz,.aeat.allianz.at,.svc,.cluster.local,github.developer.allianz.io,cmp.allianz.net,realestate-dms-sit.srv.allianz
   containers:
     jnlp:
-      cpu_request: 2
-      memory_request: 3Gi
+      cpu_request: 4
+      memory_request: 5Gi
       image: adp-jenkins-agent-maven-with-browsers:jdk17
